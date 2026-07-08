@@ -2,7 +2,7 @@ import React, { useContext } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { AuthContext } from '../context/AuthContext';
 import { ThemeContext } from '../context/ThemeContext';
-import { Moon, Sun, LogOut, User, LayoutDashboard } from 'lucide-react';
+import { Moon, Sun, LogOut, User, LayoutDashboard, Layers } from 'lucide-react';
 
 const Navbar = () => {
   const { user, logout } = useContext(AuthContext);

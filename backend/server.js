@@ -31,9 +31,20 @@ app.use('/api/auth', authRoutes);
 app.use('/api/quizzes', quizRoutes);
 app.use('/api/attempts', attemptRoutes);
 
-app.get('/', (req, res) => {
-  res.send('Quizeesphere API is running');
-});
+const path = require('path');
+
+// Serve static assets in production
+if (process.env.NODE_ENV === 'production') {
+  app.use(express.static(path.join(__dirname, '../frontend/dist')));
+
+  app.get('*', (req, res) => {
+    res.sendFile(path.resolve(__dirname, '../frontend', 'dist', 'index.html'));
+  });
+} else {
+  app.get('/', (req, res) => {
+    res.send('Quizeesphere API is running');
+  });
+}
 
 // Error handling middleware
 app.use((err, req, res, next) => {
