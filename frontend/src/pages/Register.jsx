@@ -24,8 +24,8 @@ const Register = () => {
     setError('');
     setSuccess('');
     try {
-      await register(formData);
-      setSuccess('Registration successful! Please check your email to verify your account.');
+      const res = await register(formData);
+      setSuccess(res.data || 'Registration successful!');
     } catch (err) {
       setError(err.response?.data?.error || 'Registration failed');
     }
