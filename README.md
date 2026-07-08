@@ -1,5 +1,7 @@
 # Quizeesphere 🧠🚀
 
+
+
 Welcome to **Quizeesphere**! A comprehensive, full-stack quiz platform built with the MERN stack (MongoDB, Express, React, Node.js). It empowers users to take, create, and share quizzes seamlessly, complete with automated grading, real-time leaderboards, and exclusive private quiz hosting.
 
 ## ✨ Features
@@ -31,44 +33,4 @@ Welcome to **Quizeesphere**! A comprehensive, full-stack quiz platform built wit
 * JSON Web Tokens (JWT) (Stateless authentication via `httpOnly` cookies)
 * Nodemailer (SMTP Email delivery)
 * Cloudinary & Multer (Image uploads)
-
-## 🚀 Getting Started
-
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) and [Git](https://git-scm.com/) installed on your machine. You will also need a MongoDB database (local or MongoDB Atlas) and an SMTP provider for sending emails.
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/Himanshi726/QUIZEE.git
-cd quizeesphere
-```
-
-### 2. Backend Setup
-```bash
-cd backend
-npm install
-```
-Create a `.env` file in the `backend/` directory based on the provided `.env.example` file and fill in your secrets (MongoDB URI, JWT Secret, SMTP credentials, etc.).
-```bash
-# Start the backend development server
-npm run dev
-```
-
-### 3. Frontend Setup
-Open a new terminal window:
-```bash
-cd frontend
-npm install
-# Start the Vite development server
-npm run dev
-```
-
-### 4. Visit the App
-Navigate to `http://localhost:5173` in your browser to see the app running!
-
-## 🤝 Contributing
-Contributions, issues, and feature requests are welcome! 
-
-## 📝 License
-This project is open-source and available under the [ISC License](LICENSE).
 
